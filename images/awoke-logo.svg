@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
+
+  <!-- Background (optional transparent) -->
+  <rect width="400" height="200" fill="white"></rect>
+
+  <!-- Stylized Engineering A -->
+  <polygon points="80,160 150,40 220,160" fill="none" stroke="#1e293b" stroke-width="12"></polygon>
+
+  <!-- Structural Cross Beam -->
+  <line x1="115" y1="110" x2="185" y2="110" stroke="#3b82f6" stroke-width="10"></line>
+
+  <!-- Foundation Base Line -->
+  <line x1="70" y1="170" x2="230" y2="170" stroke="#1e293b" stroke-width="6"></line>
+
+  <!-- Name Text -->
+  <text x="250" y="110" font-family="Montserrat, sans-serif" font-size="48" font-weight="700" fill="#1e293b">
+    Awoke
+  </text>
+
+  <!-- Subtitle -->
+  <text x="250" y="140" font-family="Montserrat, sans-serif" font-size="16" fill="#64748b">
+    Civil Engineer (MSc)
+  </text>
+
+</svg>
